@@ -12,7 +12,8 @@ Ficha del proyecto para Claude.
 - `index.html` + `css/style.css` + `js/script.js`.
 - `app.py` es un Flask mínimo que solo sirve los archivos estáticos (para publicarlo con
   `Procfile`/gunicorn). No hay base de datos.
-- Paleta del sitio: **rosa viejo / beige**. El logo está pendiente: por ahora se muestra el texto
+- Paleta del sitio: la del Instagram @conta.gar, **azul marino / dorado / crema** (variables en
+  `css/style.css`). El logo está pendiente: por ahora se muestra el texto
   "CONTAGAR" (hay una imagen de prueba `paralogo.jpeg`). No cambies el logo sin que Paula elija
   la versión definitiva.
 
