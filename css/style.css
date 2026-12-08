@@ -203,6 +203,11 @@ section { padding: 90px 0; }
 }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 
+/* Con 7 servicios, la última tarjeta queda sola: la centramos en escritorio */
+@media (min-width: 901px) {
+  .services__grid .card:last-child:nth-child(3n + 1) { grid-column: 2; }
+}
+
 .card__icon {
   width: 44px;
   height: 44px;
