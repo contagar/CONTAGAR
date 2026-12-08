@@ -281,41 +281,18 @@ section { padding: 90px 0; }
 .contact__list li { color: var(--sand-300); }
 .contact__list strong { color: var(--cream); }
 
-.contact__form {
+.contact__card {
   background: var(--cream);
   border-radius: var(--radius);
   padding: 32px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
 }
 
-.contact__form label {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--navy-900);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.contact__form input,
-.contact__form textarea {
-  font-family: var(--font);
-  font-weight: 400;
-  padding: 12px 14px;
-  border-radius: 8px;
-  border: 1px solid var(--sand-300);
-  font-size: 0.95rem;
-  resize: vertical;
-}
-.contact__form input:focus,
-.contact__form textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-}
-
-.contact__form .btn { align-self: flex-start; }
+.contact__card h3 { color: var(--navy-900); font-size: 1.25rem; }
+.contact__card p { color: var(--text-muted); }
+.contact__card .btn { text-align: center; }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--text-dark); color: var(--sand-300); padding: 40px 0; }
@@ -371,11 +348,4 @@ section { padding: 90px 0; }
   .about__stats { grid-template-columns: 1fr; }
 
   .footer__inner { flex-direction: column; text-align: center; }
-}
-
-/* ---------- Utilidad: mensaje de envío ---------- */
-.form-status {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--gold);
 }
